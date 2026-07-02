@@ -26,9 +26,9 @@ provider "google" {
 #}
 
 # Remote State with GCS
-#terraform {
-#  backend "gcs" {
-#    bucket  = "tfstate-bucket-vallecanas-dev"
-#    prefix  = "networking-module/state"
-#  }
-#}
+terraform {
+  backend "gcs" {
+    bucket  = "tfstate-bucket-vallecanas-dev"
+    prefix  = "networking-module/state"
+  }
+}
