@@ -1,6 +1,5 @@
 # 1. PROVIDER & IMPERSONATION
 provider "google" {
-  impersonate_service_account = "terraform-runner@vallecanas-dev.iam.gserviceaccount.com"
 }
 
 # 2. CALL THE NETWORK MODULE
