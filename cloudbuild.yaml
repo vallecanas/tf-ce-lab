@@ -1,0 +1,27 @@
+steps:
+  # Step 1: Initialize Terraform (Downloads providers and connects to GCS state bucket)
+  - id: 'tf-init'
+    name: 'hashicorp/terraform:1.5'
+    entrypoint: 'sh'
+    args:
+    - '-c'
+    - 'terraform init'
+
+  # Step 2: Terraform Plan (Shows what will change)
+  - id: 'tf-plan'
+    name: 'hashicorp/terraform:1.5'
+    entrypoint: 'sh'
+    args:
+    - '-c'
+    - 'terraform plan'
+
+  # Step 3: Terraform Apply (Executes the changes automatically)
+  - id: 'tf-apply'
+    name: 'hashicorp/terraform:1.5'
+    entrypoint: 'sh'
+    args:
+    - '-c'
+    - 'terraform apply -auto-approve'
+
+options:
+  logging: CLOUD_LOGGING_ONLY
